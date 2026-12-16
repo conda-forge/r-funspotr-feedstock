@@ -3,7 +3,7 @@
 
 package:
   name: r-funspotr
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: de45e43b1bc1e4820e8dcd8891e0b4ff18c35d73887b41afad3f96a586a2fc1c
 
 build:
-  number: 0
+  number: 1
   noarch: generic
   rpaths:
     - lib/R/lib/
